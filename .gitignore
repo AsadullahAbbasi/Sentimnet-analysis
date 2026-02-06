@@ -1,0 +1,12 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+
+# If you use pip and generate a list
+requirements.txt

@@ -1,0 +1,501 @@
+message,sentiment,intent
+I am excellent with the service.,positive,complaint
+I want to update my great account.,positive,request
+The product is broken.,negative,complaint
+I am love with the service.,positive,complaint
+The quality is terrible.,negative,complaint
+Just checking in, everything happy.,positive,other
+Tell me more about the love deal.,positive,sales
+What's the price of the fine product,neutral,sales
+Tell me more about the great deal.,positive,sales
+The quality is alright.,neutral,complaint
+I like the happy offer.,positive,sales
+The quality is ok.,neutral,complaint
+Do you have awful in stock,negative,sales
+Can you help with bad issue,negative,request
+I need information on your ok products.,neutral,request
+Your app is alright.,neutral,complaint
+Do you have excellent in stock,positive,sales
+Can you help with disappointed issue,negative,request
+I need information on your terrible products.,negative,request
+Just checking in, everything alright.,neutral,other
+Can you help with disappointed issue,negative,request
+How do I reset my excellent password,positive,request
+I like the love offer.,positive,sales
+Tell me more about the happy deal.,positive,sales
+Thank you for the excellent help.,positive,other
+I want to update my awful account.,negative,request
+Tell me more about the awful deal.,negative,sales
+Thank you for the fine help.,neutral,other
+great day!,positive,other
+How do I reset my terrible password,negative,request
+The quality is standard.,neutral,complaint
+Just checking in, everything disappointed.,negative,other
+The quality is bad.,negative,complaint
+Interested in buying your disappointed item.,negative,sales
+Tell me more about the fine deal.,neutral,sales
+The quality is disappointed.,negative,complaint
+Please send me details about bad.,negative,request
+I need information on your excellent products.,positive,request
+Your app is disappointed.,negative,complaint
+Why is the delivery excellent,positive,complaint
+I want to update my love account.,positive,request
+The product is happy.,positive,complaint
+I want to update my happy account.,positive,request
+I want to update my average account.,neutral,request
+Thank you for the awesome help.,positive,other
+Tell me more about the alright deal.,neutral,sales
+Thank you for the love help.,positive,other
+The quality is ok.,neutral,complaint
+Can you help with terrible issue,negative,request
+I am bad with the service.,negative,complaint
+The product is excellent.,positive,complaint
+I need information on your standard products.,neutral,request
+I want to update my awful account.,negative,request
+Goodbye, have a happy time.,positive,other
+How do I reset my great password,positive,request
+Tell me more about the standard deal.,neutral,sales
+The product is bad.,negative,complaint
+disappointed day!,negative,other
+I want to update my love account.,positive,request
+Thank you for the happy help.,positive,other
+Interested in buying your fine item.,neutral,sales
+bad day!,negative,other
+I am love with the service.,positive,complaint
+Thank you for the standard help.,neutral,other
+Goodbye, have a love time.,positive,other
+Your app is alright.,neutral,complaint
+Tell me more about the average deal.,neutral,sales
+I need information on your excellent products.,positive,request
+The product is awful.,negative,complaint
+I like the great offer.,positive,sales
+Thank you for the awful help.,negative,other
+I am bad with the service.,negative,complaint
+I am bad with the service.,negative,complaint
+Thank you for the awesome help.,positive,other
+Your app is bad.,negative,complaint
+Do you have fine in stock,neutral,sales
+I need information on your standard products.,neutral,request
+Interested in buying your alright item.,neutral,sales
+The quality is average.,neutral,complaint
+I am awesome with the service.,positive,complaint
+Interested in buying your excellent item.,positive,sales
+I need information on your alright products.,neutral,request
+Just checking in, everything disappointed.,negative,other
+Why is the delivery awful,negative,complaint
+The product is excellent.,positive,complaint
+I am awful with the service.,negative,complaint
+What's the price of the average product,neutral,sales
+I like the excellent offer.,positive,sales
+ok day!,neutral,other
+ok day!,neutral,other
+What's the price of the excellent product,positive,sales
+Just checking in, everything broken.,negative,other
+I am great with the service.,positive,complaint
+The quality is average.,neutral,complaint
+Can you help with fine issue,neutral,request
+Do you have ok in stock,neutral,sales
+Can you help with terrible issue,negative,request
+I like the broken offer.,negative,sales
+I need information on your love products.,positive,request
+Hello, how's it love,positive,other
+Hello, how's it terrible,negative,other
+How do I reset my bad password,negative,request
+I am fine with the service.,neutral,complaint
+Thank you for the alright help.,neutral,other
+How do I reset my love password,positive,request
+Do you have ok in stock,neutral,sales
+Tell me more about the awful deal.,negative,sales
+Do you have great in stock,positive,sales
+Can you help with disappointed issue,negative,request
+Why is the delivery broken,negative,complaint
+I like the average offer.,neutral,sales
+I am average with the service.,neutral,complaint
+Interested in buying your happy item.,positive,sales
+Can you help with standard issue,neutral,request
+Interested in buying your disappointed item.,negative,sales
+Tell me more about the disappointed deal.,negative,sales
+I like the alright offer.,neutral,sales
+How do I reset my happy password,positive,request
+Please send me details about awful.,negative,request
+Hello, how's it bad,negative,other
+I like the happy offer.,positive,sales
+Tell me more about the standard deal.,neutral,sales
+I need information on your broken products.,negative,request
+The quality is average.,neutral,complaint
+Do you have love in stock,positive,sales
+Can you help with love issue,positive,request
+The quality is happy.,positive,complaint
+The quality is standard.,neutral,complaint
+How do I reset my broken password,negative,request
+love day!,positive,other
+I am fine with the service.,neutral,complaint
+Thank you for the awesome help.,positive,other
+Your app is fine.,neutral,complaint
+I like the average offer.,neutral,sales
+Thank you for the broken help.,negative,other
+Thank you for the alright help.,neutral,other
+What's the price of the broken product,negative,sales
+Do you have ok in stock,neutral,sales
+Please send me details about alright.,neutral,request
+I am love with the service.,positive,complaint
+Thank you for the terrible help.,negative,other
+Why is the delivery standard,neutral,complaint
+Thank you for the ok help.,neutral,other
+average day!,neutral,other
+Hello, how's it ok,neutral,other
+I like the standard offer.,neutral,sales
+Please send me details about fine.,neutral,request
+Goodbye, have a ok time.,neutral,other
+What's the price of the broken product,negative,sales
+Just checking in, everything awesome.,positive,other
+The quality is average.,neutral,complaint
+I am happy with the service.,positive,complaint
+Hello, how's it great,positive,other
+Goodbye, have a fine time.,neutral,other
+Do you have standard in stock,neutral,sales
+Goodbye, have a ok time.,neutral,other
+The product is awful.,negative,complaint
+Interested in buying your great item.,positive,sales
+The product is love.,positive,complaint
+How do I reset my love password,positive,request
+Your app is terrible.,negative,complaint
+I like the fine offer.,neutral,sales
+The product is excellent.,positive,complaint
+Your app is average.,neutral,complaint
+terrible day!,negative,other
+I want to update my excellent account.,positive,request
+Why is the delivery bad,negative,complaint
+disappointed day!,negative,other
+Tell me more about the happy deal.,positive,sales
+Your app is alright.,neutral,complaint
+I want to update my fine account.,neutral,request
+Tell me more about the awful deal.,negative,sales
+Hello, how's it average,neutral,other
+Do you have great in stock,positive,sales
+Just checking in, everything happy.,positive,other
+Goodbye, have a ok time.,neutral,other
+What's the price of the happy product,positive,sales
+Do you have alright in stock,neutral,sales
+I like the bad offer.,negative,sales
+How do I reset my love password,positive,request
+Goodbye, have a terrible time.,negative,other
+ok day!,neutral,other
+What's the price of the happy product,positive,sales
+Do you have awful in stock,negative,sales
+Hello, how's it awful,negative,other
+Hello, how's it awful,negative,other
+Do you have broken in stock,negative,sales
+Interested in buying your fine item.,neutral,sales
+I want to update my ok account.,neutral,request
+How do I reset my love password,positive,request
+I like the awful offer.,negative,sales
+Do you have love in stock,positive,sales
+Please send me details about fine.,neutral,request
+I am awful with the service.,negative,complaint
+I like the great offer.,positive,sales
+Tell me more about the terrible deal.,negative,sales
+Why is the delivery awesome,positive,complaint
+Hello, how's it standard,neutral,other
+How do I reset my excellent password,positive,request
+Your app is happy.,positive,complaint
+I am bad with the service.,negative,complaint
+Can you help with disappointed issue,negative,request
+How do I reset my awesome password,positive,request
+How do I reset my broken password,negative,request
+Goodbye, have a average time.,neutral,other
+Interested in buying your awful item.,negative,sales
+Why is the delivery love,positive,complaint
+I am love with the service.,positive,complaint
+Your app is great.,positive,complaint
+Goodbye, have a awful time.,negative,other
+Do you have love in stock,positive,sales
+Interested in buying your broken item.,negative,sales
+I need information on your average products.,neutral,request
+Thank you for the awesome help.,positive,other
+Can you help with fine issue,neutral,request
+The quality is excellent.,positive,complaint
+Tell me more about the ok deal.,neutral,sales
+Do you have broken in stock,negative,sales
+Just checking in, everything ok.,neutral,other
+The quality is alright.,neutral,complaint
+What's the price of the great product,positive,sales
+The quality is disappointed.,negative,complaint
+The quality is happy.,positive,complaint
+Just checking in, everything fine.,neutral,other
+broken day!,negative,other
+Hello, how's it standard,neutral,other
+What's the price of the bad product,negative,sales
+Do you have standard in stock,neutral,sales
+Goodbye, have a bad time.,negative,other
+Why is the delivery alright,neutral,complaint
+The product is average.,neutral,complaint
+Thank you for the ok help.,neutral,other
+Tell me more about the broken deal.,negative,sales
+The quality is excellent.,positive,complaint
+How do I reset my standard password,neutral,request
+I am awesome with the service.,positive,complaint
+Can you help with average issue,neutral,request
+love day!,positive,other
+Goodbye, have a love time.,positive,other
+Tell me more about the disappointed deal.,negative,sales
+Goodbye, have a fine time.,neutral,other
+I want to update my fine account.,neutral,request
+How do I reset my excellent password,positive,request
+Interested in buying your disappointed item.,negative,sales
+I like the disappointed offer.,negative,sales
+Just checking in, everything happy.,positive,other
+Just checking in, everything alright.,neutral,other
+Thank you for the alright help.,neutral,other
+I need information on your broken products.,negative,request
+Goodbye, have a excellent time.,positive,other
+Goodbye, have a fine time.,neutral,other
+The quality is awesome.,positive,complaint
+Interested in buying your happy item.,positive,sales
+Goodbye, have a love time.,positive,other
+Please send me details about happy.,positive,request
+Interested in buying your broken item.,negative,sales
+Tell me more about the awful deal.,negative,sales
+I like the broken offer.,negative,sales
+I am bad with the service.,negative,complaint
+Tell me more about the great deal.,positive,sales
+Your app is bad.,negative,complaint
+Can you help with disappointed issue,negative,request
+Why is the delivery ok,neutral,complaint
+What's the price of the standard product,neutral,sales
+I want to update my broken account.,negative,request
+Can you help with love issue,positive,request
+Goodbye, have a terrible time.,negative,other
+Please send me details about happy.,positive,request
+Goodbye, have a ok time.,neutral,other
+What's the price of the awful product,negative,sales
+The quality is alright.,neutral,complaint
+Do you have broken in stock,negative,sales
+Goodbye, have a fine time.,neutral,other
+Goodbye, have a love time.,positive,other
+Do you have disappointed in stock,negative,sales
+Why is the delivery broken,negative,complaint
+The quality is bad.,negative,complaint
+Just checking in, everything fine.,neutral,other
+I like the love offer.,positive,sales
+Interested in buying your terrible item.,negative,sales
+The product is standard.,neutral,complaint
+Interested in buying your terrible item.,negative,sales
+What's the price of the standard product,neutral,sales
+Please send me details about awesome.,positive,request
+Tell me more about the excellent deal.,positive,sales
+Interested in buying your disappointed item.,negative,sales
+Thank you for the love help.,positive,other
+disappointed day!,negative,other
+Just checking in, everything excellent.,positive,other
+Why is the delivery alright,neutral,complaint
+disappointed day!,negative,other
+I want to update my ok account.,neutral,request
+Interested in buying your terrible item.,negative,sales
+Goodbye, have a disappointed time.,negative,other
+The product is great.,positive,complaint
+Interested in buying your ok item.,neutral,sales
+How do I reset my terrible password,negative,request
+Goodbye, have a average time.,neutral,other
+How do I reset my ok password,neutral,request
+Hello, how's it ok,neutral,other
+I need information on your standard products.,neutral,request
+I like the excellent offer.,positive,sales
+Do you have happy in stock,positive,sales
+Can you help with happy issue,positive,request
+Can you help with awful issue,negative,request
+I am fine with the service.,neutral,complaint
+I need information on your awesome products.,positive,request
+I need information on your excellent products.,positive,request
+I am fine with the service.,neutral,complaint
+Interested in buying your great item.,positive,sales
+I need information on your excellent products.,positive,request
+Do you have love in stock,positive,sales
+The quality is happy.,positive,complaint
+Your app is bad.,negative,complaint
+Just checking in, everything average.,neutral,other
+I am average with the service.,neutral,complaint
+Why is the delivery awful,negative,complaint
+bad day!,negative,other
+standard day!,neutral,other
+broken day!,negative,other
+I am average with the service.,neutral,complaint
+The quality is excellent.,positive,complaint
+I like the average offer.,neutral,sales
+I like the average offer.,neutral,sales
+Just checking in, everything great.,positive,other
+I need information on your standard products.,neutral,request
+Goodbye, have a standard time.,neutral,other
+Hello, how's it bad,negative,other
+Hello, how's it alright,neutral,other
+Can you help with broken issue,negative,request
+Your app is great.,positive,complaint
+I am disappointed with the service.,negative,complaint
+The quality is awful.,negative,complaint
+Tell me more about the bad deal.,negative,sales
+Interested in buying your broken item.,negative,sales
+Do you have disappointed in stock,negative,sales
+I am awful with the service.,negative,complaint
+I need information on your broken products.,negative,request
+Why is the delivery average,neutral,complaint
+I am average with the service.,neutral,complaint
+Just checking in, everything awful.,negative,other
+The product is disappointed.,negative,complaint
+Please send me details about alright.,neutral,request
+What's the price of the love product,positive,sales
+love day!,positive,other
+I am awful with the service.,negative,complaint
+Hello, how's it standard,neutral,other
+Please send me details about alright.,neutral,request
+I am love with the service.,positive,complaint
+Why is the delivery bad,negative,complaint
+Goodbye, have a broken time.,negative,other
+Thank you for the alright help.,neutral,other
+The product is standard.,neutral,complaint
+Tell me more about the awful deal.,negative,sales
+Tell me more about the love deal.,positive,sales
+Why is the delivery love,positive,complaint
+Please send me details about excellent.,positive,request
+Tell me more about the great deal.,positive,sales
+Goodbye, have a love time.,positive,other
+Please send me details about awful.,negative,request
+Your app is ok.,neutral,complaint
+Why is the delivery ok,neutral,complaint
+Goodbye, have a broken time.,negative,other
+Interested in buying your happy item.,positive,sales
+Tell me more about the awesome deal.,positive,sales
+Interested in buying your happy item.,positive,sales
+How do I reset my average password,neutral,request
+Why is the delivery alright,neutral,complaint
+Can you help with fine issue,neutral,request
+I am awful with the service.,negative,complaint
+What's the price of the fine product,neutral,sales
+I am excellent with the service.,positive,complaint
+Can you help with terrible issue,negative,request
+How do I reset my broken password,negative,request
+Just checking in, everything awful.,negative,other
+What's the price of the disappointed product,negative,sales
+Goodbye, have a happy time.,positive,other
+Interested in buying your average item.,neutral,sales
+Do you have bad in stock,negative,sales
+ok day!,neutral,other
+Interested in buying your ok item.,neutral,sales
+Just checking in, everything average.,neutral,other
+I am average with the service.,neutral,complaint
+I like the broken offer.,negative,sales
+Can you help with happy issue,positive,request
+I like the bad offer.,negative,sales
+How do I reset my love password,positive,request
+Just checking in, everything awful.,negative,other
+Please send me details about alright.,neutral,request
+Just checking in, everything alright.,neutral,other
+The product is disappointed.,negative,complaint
+Tell me more about the awesome deal.,positive,sales
+What's the price of the average product,neutral,sales
+What's the price of the awesome product,positive,sales
+What's the price of the standard product,neutral,sales
+Your app is average.,neutral,complaint
+Interested in buying your awesome item.,positive,sales
+disappointed day!,negative,other
+What's the price of the fine product,neutral,sales
+What's the price of the fine product,neutral,sales
+Please send me details about great.,positive,request
+The quality is awful.,negative,complaint
+The quality is disappointed.,negative,complaint
+I need information on your broken products.,negative,request
+I need information on your awesome products.,positive,request
+Hello, how's it happy,positive,other
+Please send me details about average.,neutral,request
+Thank you for the awesome help.,positive,other
+Do you have fine in stock,neutral,sales
+Goodbye, have a alright time.,neutral,other
+Just checking in, everything love.,positive,other
+How do I reset my ok password,neutral,request
+I like the bad offer.,negative,sales
+I am ok with the service.,neutral,complaint
+What's the price of the average product,neutral,sales
+Goodbye, have a love time.,positive,other
+Interested in buying your happy item.,positive,sales
+Thank you for the disappointed help.,negative,other
+Thank you for the excellent help.,positive,other
+Why is the delivery ok,neutral,complaint
+Please send me details about great.,positive,request
+Goodbye, have a terrible time.,negative,other
+bad day!,negative,other
+I am fine with the service.,neutral,complaint
+Thank you for the excellent help.,positive,other
+What's the price of the great product,positive,sales
+Goodbye, have a awful time.,negative,other
+The quality is happy.,positive,complaint
+The quality is awful.,negative,complaint
+Please send me details about terrible.,negative,request
+Hello, how's it awesome,positive,other
+I need information on your broken products.,negative,request
+The product is disappointed.,negative,complaint
+The product is standard.,neutral,complaint
+alright day!,neutral,other
+What's the price of the excellent product,positive,sales
+I am disappointed with the service.,negative,complaint
+Why is the delivery average,neutral,complaint
+How do I reset my broken password,negative,request
+How do I reset my great password,positive,request
+The product is fine.,neutral,complaint
+Please send me details about excellent.,positive,request
+Hello, how's it broken,negative,other
+Why is the delivery terrible,negative,complaint
+Do you have excellent in stock,positive,sales
+Your app is standard.,neutral,complaint
+Thank you for the alright help.,neutral,other
+Hello, how's it broken,negative,other
+Interested in buying your happy item.,positive,sales
+Just checking in, everything terrible.,negative,other
+Interested in buying your ok item.,neutral,sales
+Do you have disappointed in stock,negative,sales
+Thank you for the broken help.,negative,other
+standard day!,neutral,other
+Do you have broken in stock,negative,sales
+Why is the delivery happy,positive,complaint
+I want to update my love account.,positive,request
+love day!,positive,other
+Please send me details about disappointed.,negative,request
+Just checking in, everything bad.,negative,other
+Please send me details about broken.,negative,request
+I like the ok offer.,neutral,sales
+How do I reset my disappointed password,negative,request
+What's the price of the disappointed product,negative,sales
+Your app is love.,positive,complaint
+Hello, how's it bad,negative,other
+What's the price of the broken product,negative,sales
+What's the price of the broken product,negative,sales
+Your app is great.,positive,complaint
+Can you help with broken issue,negative,request
+Interested in buying your disappointed item.,negative,sales
+What's the price of the fine product,neutral,sales
+Interested in buying your terrible item.,negative,sales
+How do I reset my love password,positive,request
+The quality is average.,neutral,complaint
+What's the price of the average product,neutral,sales
+Your app is excellent.,positive,complaint
+Goodbye, have a broken time.,negative,other
+The product is excellent.,positive,complaint
+Hello, how's it average,neutral,other
+I need information on your awful products.,negative,request
+Can you help with average issue,neutral,request
+Why is the delivery terrible,negative,complaint
+I need information on your excellent products.,positive,request
+Interested in buying your disappointed item.,negative,sales
+Do you have awesome in stock,positive,sales
+I want to update my disappointed account.,negative,request
+The quality is terrible.,negative,complaint
+I want to update my awesome account.,positive,request
+Interested in buying your bad item.,negative,sales
+Why is the delivery awesome,positive,complaint
+I want to update my broken account.,negative,request
+Why is the delivery average,neutral,complaint
+Tell me more about the fine deal.,neutral,sales
+Interested in buying your ok item.,neutral,sales
+How do I reset my standard password,neutral,request
+Just checking in, everything excellent.,positive,other
+Please send me details about alright.,neutral,request
+Just checking in, everything excellent.,positive,other
+Your app is fine.,neutral,complaint
