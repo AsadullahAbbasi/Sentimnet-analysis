@@ -21,7 +21,7 @@ The code reads the `data.csv` file, specifically handling commas within the 'mes
 """
 
 # Step 1: Load data (handle commas in messages)
-with open('/content/data.csv', 'r') as f:
+with open('data_with_intent.csv', 'r', encoding='utf-8') as f:
     lines = f.readlines()
 
 data = []
@@ -47,8 +47,18 @@ A `preprocess` function is defined to convert text to lowercase and remove punct
 
 # Step 2: Preprocess
 def preprocess(text):
+    import re
+    # Convert to lowercase
     text = text.lower()
-    text = text.translate(str.maketrans('', '', string.punctuation))
+    # Remove URLs
+    text = re.sub(r'http\S+|www\S+|https\S+', '', text, flags=re.MULTILINE)
+    # Remove mentions and hashtags (but keep the text after)
+    text = re.sub(r'@\w+', '', text)
+    # Remove extra whitespace
+    text = re.sub(r'\s+', ' ', text).strip()
+    # Keep punctuation for sentiment (exclamation marks, question marks matter)
+    # Just remove some special characters but keep ! ? and -
+    text = re.sub(r'[^\w\s!?\-.]', '', text)
     return text
 
 df['processed'] = df['message'].apply(preprocess)
@@ -73,7 +83,7 @@ X_train, X_test, y_train_sent, y_test_sent, y_train_int, y_test_int = train_test
 """
 
 # Step 4: Vectorize
-vectorizer = TfidfVectorizer()
+vectorizer = TfidfVectorizer(max_features=5000, ngram_range=(1, 2), min_df=2, max_df=0.9)
 X_train_tf = vectorizer.fit_transform(X_train)
 X_test_tf = vectorizer.transform(X_test)
 
@@ -83,10 +93,17 @@ A Logistic Regression model is trained to classify sentiment. The `multi_class='
 """
 
 # Step 5: Train and Evaluate Sentiment model
-clf_sent = LogisticRegression(multi_class='ovr', solver='liblinear') # Added solver for better convergence
+clf_sent = LogisticRegression(solver='lbfgs', max_iter=500, class_weight='balanced')
 clf_sent.fit(X_train_tf, y_train_sent)
 pred_sent = clf_sent.predict(X_test_tf)
 print("\nSentiment Report:\n", classification_report(y_test_sent, pred_sent))
+
+# Step 6: Train and Evaluate Intent model
+# Use class_weight='balanced' to handle imbalanced classes
+clf_int = LogisticRegression(solver='lbfgs', max_iter=500, class_weight='balanced')
+clf_int.fit(X_train_tf, y_train_int)
+pred_int = clf_int.predict(X_test_tf)
+print("\nIntent Report:\n", classification_report(y_test_int, pred_int))
 
 """### Step 9: Test the models with new input"""
 
@@ -112,17 +129,6 @@ for i, message in enumerate(new_messages):
     print(f"Message: {message}")
     print(f"  Predicted Sentiment: {predicted_sentiment[i]}")
     print(f"  Predicted Intent: {predicted_intent[i]}\n")
-
-"""### Step 7: Train and evaluate Intent Model
-
-Similarly, another Logistic Regression model is trained for intent classification, following the same training and evaluation process as the sentiment model.
-"""
-
-# Step 6: Train and Evaluate Intent model
-clf_int = LogisticRegression(multi_class='ovr', solver='liblinear') # Added solver for better convergence
-clf_int.fit(X_train_tf, y_train_int)
-pred_int = clf_int.predict(X_test_tf)
-print("\nIntent Report:\n", classification_report(y_test_int, pred_int))
 
 """### Step 8: Calculate sentiment uncertainty
 
